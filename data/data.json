@@ -1,8 +1,8 @@
 {
   "meta": {
-    "date": "Wednesday, December 16, 2026 · 01:00 AM EST",
+    "date": "Wednesday, December 16, 2026 · 04:16 PM EST",
     "dateShort": "Dec 16, 2026",
-    "runTime": "01:00 AM EST",
+    "runTime": "04:16 PM EST",
     "posture": "ELEVATED",
     "postureSev": "high",
     "counts": {
@@ -16,7 +16,7 @@
     {
       "category": "US Equities",
       "name": "S&P 500",
-      "value": "6,893.46",
+      "value": "6,974.08",
       "unit": "Index · daily close",
       "note": "Broad equity risk-on/risk-off signal. High VIX or S&P drawdown signals demand risk for Southwire construction end markets.",
       "change": "▼ 0.00% day-over-day",
@@ -26,8 +26,8 @@
     {
       "category": "Energy",
       "name": "Brent Crude",
-      "value": "$82.22 /bbl",
-      "unit": "WTI $76.34 /bbl",
+      "value": "$85.02 /bbl",
+      "unit": "WTI $78.82 /bbl",
       "note": "Energy costs affect Southwire manufacturing and logistics. Sustained Brent >$90 pressures freight and resin input costs.",
       "change": "▼ 0.00% day-over-day",
       "changeSev": "good",
@@ -37,7 +37,7 @@
       "category": "Critical Input",
       "name": "Copper (LME)",
       "value": "$5.33 /lb",
-      "unit": "($11,745 /MT) · LME spot",
+      "unit": "($11,753 /MT) · LME spot",
       "note": "Primary raw material. Copper content of wire drives COGS. Sustained elevation compresses margin unless hedged or repriced.",
       "change": "▼ 0.00% day-over-day",
       "changeSev": "good",
@@ -46,7 +46,7 @@
     {
       "category": "Critical Input",
       "name": "Aluminum (LME)",
-      "value": "$2,770.00 /lb",
+      "value": "$2,716.75 /lb",
       "unit": "LME spot · Midwest premium add",
       "note": "Key input for aluminum wire and cable. Price signals secondary cost pressure and hedge calendar triggers.",
       "change": "▼ 0.00% day-over-day",
@@ -66,17 +66,17 @@
     {
       "category": "Volatility",
       "name": "VIX",
-      "value": "25.40",
+      "value": "23.87",
       "unit": "CBOE Volatility Index",
       "note": "Equity market fear gauge. VIX >25 indicates risk-off environment; monitor customer demand signals and receivables.",
       "change": "▼ 0.00% day-over-day",
       "changeSev": "warn",
-      "sev": "high"
+      "sev": "moderate"
     },
     {
       "category": "Macro",
       "name": "Natural Gas",
-      "value": "$3.901 /MMBtu",
+      "value": "$3.920 /MMBtu",
       "unit": "Henry Hub futures",
       "note": "Energy input for manufacturing and logistics. Sustained elevation pressures margin. Drives residential heating demand indirectly.",
       "change": "▼ 0.00% day-over-day",
@@ -86,7 +86,7 @@
     {
       "category": "Safe Haven",
       "name": "Gold",
-      "value": "$3,703 /oz",
+      "value": "$3,675 /oz",
       "unit": "COMEX spot",
       "note": "Risk sentiment indicator. Gold >$3,000 with VIX elevation signals macro uncertainty that may dampen CapEx spending by customers.",
       "change": "▼ 0.00% day-over-day",
@@ -97,12 +97,11 @@
   "charts": [
     {
       "name": "S&P 500 · 30d",
-      "value": "6,893.46",
+      "value": "6,974.08",
       "chg": "0.0%",
       "bad": false,
-      "range": "30d range: 6,910.39 – 7,416.59",
+      "range": "30d range: 6,893.46 – 7,405.98",
       "pts": [
-        7416.5898,
         7340.5298,
         7323.6299,
         7175.8301,
@@ -121,15 +120,17 @@
         7258.0698,
         7046.5698,
         7066.1699,
-        6984.5801
+        6984.5801,
+        6893.46,
+        6974.0801
       ]
     },
     {
       "name": "Brent Crude · 30d",
-      "value": "82.22",
+      "value": "85.02",
       "chg": "0.0%",
       "bad": true,
-      "range": "30d range: 82.22 – 95.66",
+      "range": "30d range: 83.17 – 95.66",
       "pts": [
         92.44,
         93.14,
@@ -152,12 +153,12 @@
         84.77,
         84.78,
         83.17,
-        82.22
+        85.02
       ]
     },
     {
       "name": "Gold · 30d",
-      "value": "3,703.30",
+      "value": "3,675.10",
       "chg": "0.0%",
       "bad": false,
       "range": "30d range: 3,515.40 – 3,864.20",
@@ -183,12 +184,12 @@
         3743.7,
         3689.6001,
         3738.1001,
-        3703.3
+        3674.3
       ]
     },
     {
       "name": "VIX · 30d",
-      "value": "25.40",
+      "value": "23.87",
       "chg": "0.0%",
       "bad": true,
       "range": "30d range: 18.38 – 35.89",
@@ -213,7 +214,9 @@
         20.73,
         26.23,
         23.25,
-        24.61
+        24.61,
+        25.4,
+        23.87
       ]
     },
     {
@@ -244,122 +247,122 @@
         5.389,
         5.235,
         5.2435,
-        5.326
+        5.331
       ]
     }
   ],
   "wire": [
     {
       "outlet": "NPR",
-      "title": "Supreme Court denies Washington teen's request to ban trans athletes in school sports",
-      "url": "https://www.npr.org/2026/12/15/nx-s1-6001818/supreme-court-transgender-sports-wrestling-washington-state",
-      "summary": "For almost 20 years, Washington state law has allowed transgender athletes to compete in public school sports based on their gender identity.",
-      "pub_date": "Tue, 15 Dec 2026 21:03:40 -0500"
+      "title": "'Morning Edition' hosts revisit their favorite interviews of 2026",
+      "url": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
+      "summary": "Curious what we talked about this year beyond the headlines? Here are eight Morning Edition interviews worth a second listen.",
+      "pub_date": "Wed, 16 Dec 2026 15:51:51 -0500"
     },
     {
       "outlet": "NPR",
-      "title": "BBC lawyers to question Trump under oath next month in defamation case",
-      "url": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
-      "summary": "While he has testified in lawsuits numerous times, it will be the first time Trump has been deposed for any litigation while serving in office.",
-      "pub_date": "Tue, 15 Dec 2026 17:37:17 -0500"
+      "title": "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail",
+      "summary": "When 26-year-old Carter Nelson's dad saw a problem with the classic 5-gallon bucket, Nelson, an entrepreneur in Minneapolis, got to work. He designed a new one — and now, social media can't get enough.",
+      "pub_date": "Wed, 16 Dec 2026 13:37:36 -0500"
     },
     {
       "outlet": "NPR",
-      "title": "Tired of bailouts and tariff losses, farmers want a Farm Bill that delivers long term stability",
-      "url": "https://www.npr.org/2026/12/15/nx-s1-6068123/tired-of-bailouts-and-tariff-losses-farmers-want-a-farm-bill-that-delivers-long-term-stability",
-      "summary": "Farmers are pressing Congress to pass a five year Farm Bill by the end of the week. But some think the bi-partisan agreement doesn't do enough to address the longer term economic viability of American farms.",
-      "pub_date": "Tue, 15 Dec 2026 17:06:56 -0500"
+      "title": "What can a Democrat-controlled Congress do with Trump in the White House?",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080365/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house",
+      "summary": "The New York Times Chief Congressional Correspondent Carl Hulse takes stock of the dramatic changes coming to Washington in January, as Democrats control the House and Senate with healthy majorities.",
+      "pub_date": "Wed, 16 Dec 2026 11:45:02 -0500"
     },
     {
       "outlet": "NPR",
-      "title": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
-      "url": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
-      "summary": "FBI agent George Piro spent six months in Iraq with Saddam. His memoir paints a portrait of a complicated man who wrote poetry and was afraid of flying — and also committed crimes against humanity.",
-      "pub_date": "Tue, 15 Dec 2026 14:10:20 -0500"
+      "title": "A new maternity billing system starts Jan. 1 and it's no bundle of joy",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6072178/health-insurance-pregnancy-birth-costs-affordability",
+      "summary": "For patients who are expecting a baby, the scheduled Jan. 1 switch to à la carte maternity care billing may result in more copayments and higher out-of-pocket costs.",
+      "pub_date": "Wed, 16 Dec 2026 11:32:04 -0500"
     },
     {
       "outlet": "NPR",
-      "title": "Takeaways from the Trump-hosted G20 summit",
-      "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
-      "summary": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one.",
-      "pub_date": "Tue, 15 Dec 2026 12:01:00 -0500"
+      "title": "Greetings from India's Himalayan village dotted with 'ghost houses'",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
+      "summary": "In the Himalayas near India's border with China, clusters of concrete structures have sprung up that nobody lives in. The locals call them \"ghost houses.\"",
+      "pub_date": "Wed, 16 Dec 2026 08:58:16 -0500"
     },
     {
       "outlet": "NPR",
-      "title": "A politician said Jesus' family would be arrested by ICE.  A fierce debate ensued",
-      "url": "https://www.npr.org/2026/12/15/nx-s1-6079848/a-politician-said-jesus-family-would-be-arrested-by-ice-a-fierce-debate-ensued",
-      "summary": "\"If the Holy Family came to America today, Joseph would be picked up by ICE on his way to work,\" said Senator-elect James Talarico of Texas. That comment led to pushback from ICE and conservative pastors.",
-      "pub_date": "Tue, 15 Dec 2026 11:53:24 -0500"
+      "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
+      "summary": "A bipartisan group of attorneys general are asking a federal court to force AI developers to adopt new safety practices in face of threats to security and critical infrastructure.",
+      "pub_date": "Wed, 16 Dec 2026 08:00:03 -0500"
     },
     {
       "outlet": "NPR",
-      "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
-      "url": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
-      "summary": "The explosion Sunday evening ripped through the mine in the state's Kulti area near the city of Asansol.",
-      "pub_date": "Tue, 15 Dec 2026 08:58:16 -0500"
+      "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+      "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+      "summary": "This is the first time a federal agent has faced criminal charges for the killing of Alex Pretti. And, after the G20 summit ended, one leader stayed behind: China's president.",
+      "pub_date": "Wed, 16 Dec 2026 07:21:39 -0500"
     },
     {
       "outlet": "NPR",
-      "title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
-      "url": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
-      "summary": "Trump barred South Africa's President Cyril Ramaphosa from the summit after a dispute over race politics. And, a 17-year-old is facing second-degree murder charges for the fatal attack of Liang Jiecai.",
-      "pub_date": "Tue, 15 Dec 2026 07:31:01 -0500"
+      "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
+      "url": "https://www.npr.org/sections/planet-money/2026/12/16/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
+      "summary": "A sweeping study of nearly 10 million American founders suggests early-career experience may matter more than financing in determining who starts a successful business.",
+      "pub_date": "Wed, 16 Dec 2026 06:00:00 -0500"
     },
     {
       "outlet": "NPR",
-      "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
-      "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
-      "summary": "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls.",
-      "pub_date": "Tue, 15 Dec 2026 06:11:00 -0500"
+      "title": "'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6050906/rare-earth-lutnick-commerce-mine",
+      "summary": "With funding from Lutnick's Department of Commerce, and money raised by his former firm on Wall Street, USA Rare Earth vaulted to the top.",
+      "pub_date": "Wed, 16 Dec 2026 05:00:00 -0500"
     },
     {
       "outlet": "NPR",
-      "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
-      "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
-      "summary": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
-      "pub_date": "Tue, 15 Dec 2026 05:16:20 -0500"
+      "title": "Border Patrol agent charged with murder in killing of Alex Pretti",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080240/border-patrol-agent-charged-with-murder-in-killing-of-alex-pretti",
+      "summary": "A Border Patrol agent has been charged in the killing of Alex Pretti during the Trump administration's aggressive immigration crackdown in Minnesota in January.",
+      "pub_date": "Wed, 16 Dec 2026 04:09:36 -0500"
     },
     {
       "outlet": "BBC",
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
-      "pub_date": "Wed, 16 Dec 2026 05:53:15 GMT"
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+      "pub_date": "Wed, 16 Dec 2026 20:46:34 GMT"
     },
     {
       "outlet": "BBC",
-      "title": "G20 exposes rifts between Trump and allies on Russia",
-      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-      "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
-      "pub_date": "Wed, 16 Dec 2026 01:44:27 GMT"
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+      "pub_date": "Wed, 16 Dec 2026 14:22:58 GMT"
     },
     {
       "outlet": "BBC",
-      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-      "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-      "pub_date": "Tue, 15 Dec 2026 21:32:38 GMT"
+      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+      "pub_date": "Wed, 16 Dec 2026 16:54:50 GMT"
     },
     {
       "outlet": "BBC",
-      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-      "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
-      "pub_date": "Tue, 15 Dec 2026 18:02:43 GMT"
+      "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+      "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+      "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
+      "pub_date": "Wed, 16 Dec 2026 14:21:56 GMT"
     },
     {
       "outlet": "BBC",
-      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
-      "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
-      "pub_date": "Tue, 15 Dec 2026 17:02:38 GMT"
+      "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+      "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+      "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+      "pub_date": "Wed, 16 Dec 2026 19:26:16 GMT"
     },
     {
       "outlet": "BBC",
-      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
-      "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
-      "summary": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
-      "pub_date": "Tue, 15 Dec 2026 19:32:53 GMT"
+      "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+      "summary": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
+      "pub_date": "Wed, 16 Dec 2026 17:45:34 GMT"
     }
   ],
   "segments": [
@@ -385,7 +388,7 @@
           {
             "cat": "Wire Input",
             "name": "Aluminum (LME)",
-            "val": "$2,770.00 /lb",
+            "val": "$2,716.75 /lb",
             "unit": "LME spot",
             "note": "Al wire and insulation",
             "chg": "0.00% day",
@@ -395,7 +398,7 @@
           {
             "cat": "Energy",
             "name": "WTI Crude",
-            "val": "$76.34 /bbl",
+            "val": "$78.82 /bbl",
             "unit": "NYMEX front month",
             "note": "Logistics and resin proxy",
             "chg": "0.00% day",
@@ -405,7 +408,7 @@
           {
             "cat": "Energy",
             "name": "Natural Gas",
-            "val": "$3.901 /MMBtu",
+            "val": "$3.920 /MMBtu",
             "unit": "Henry Hub",
             "note": "Manufacturing energy cost",
             "chg": "0.00% day",
